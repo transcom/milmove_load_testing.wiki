@@ -4,7 +4,7 @@
 
 ## Running custom tests
 
-To run specific load testing workflows or have more control over test parameters, you will need to use a custom locust command. This will
+Once you have completed the setup for this repo you can run preset commands as listed in the [README.md](https://github.com/transcom/milmove_load_testing) or you can run custom tests. To run specific load testing workflows or have more control over test parameters, you will need to use a custom locust command. This will
 look something like:
 
 ```sh
