@@ -8,7 +8,7 @@ Once you have completed the setup for this repo you can run preset commands as l
 look something like:
 
 ```sh
-locust -f locustfiles/<file_to_test>.py --host <local/exp>
+locust -f locustfiles/<file_to_test>.py --host <local/dp3>
 ```
 
 Ex:
